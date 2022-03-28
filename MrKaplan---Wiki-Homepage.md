@@ -1,4 +1,3 @@
-# MrKaplan | Wiki
 ## Description
 MrKaplan is a tool aimed to help red teamers to stay hidden and clear as much as traces possible. It works by saving information such as the time it ran, under which user and "reverting" the computer to look like before MrKaplan ran.
 
