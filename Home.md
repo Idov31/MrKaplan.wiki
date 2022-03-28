@@ -16,5 +16,5 @@ Currently I'm working on several things:
 - Add do not clean feature
 - Add **A LOT** more artifacts
 
-## Why did you chose PowerShell?
+## Why you chose PowerShell?
 It is an easy language that installed on every modern windows computer and has great integration with the OS.
