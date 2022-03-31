@@ -1,0 +1,6 @@
+## Description
+This module contains every artifact that is registry key, why it is an artifact and why cleaning it will help an attacker to stay hidden.<br /><br />
+
+## Current Artifacts
+> ### BAM Key
+This key contains everything that a user ran and when did he run it. The key is under HKEY_LOCAL_MACHINE and contains this data for each SID.<br /> MrKaplan resolving every username to its SID and deleting the data that created within the defined time range.
