@@ -2,9 +2,20 @@
 MrKaplan is a tool aimed to help red teamers to stay hidden and clear as much as traces possible. It works by saving information such as the time it ran, under which user and "reverting" the computer to look like before MrKaplan ran.
 
 ## What this wiki contains?
-- This page.
+- This page (Switches, motivation).
 - Explanation on each module.
 - Explanation on each artifact and why it is here.
+
+## Switches and their meaning
+As you saw from the help command, there are few options that MrKaplan can run with:
+- -Users: This option cannot be run with -RunAsUser, the users option allows to delete artifacts for another users on the current PC (the current user comes by default and there is no need to add it).
+- -RunAsUser: This option cannot be run with -Users, the RunAsUsers option allows to delete artifact with only user privileges.
+- -EtwBypassMethod: This option cannot be run with -RunAsUser, the EtwBypassMethod option allows to choose which method will be selected to stop event logging (You can read more about it in the Event Logging bypass section).
+
+## Running states
+- begin: When you want to start your operation use this command with the switches above and MrKaplan will create the fitting config file.
+- end: When you want to clean up evidences and finished your operation, run this command with the config file in your current directory.
+- timestomp: When you want to timestomp a file in the end of your operations use this command with -StompedFilePath to save the required information.
 
 ## Why you created this project?
 I see a lot of tools that aim to leave no traces behind and re-implement the same checks (and missing some) to remove artifacts. The purpose of this tool is to be an easy, plug and play tool for any red teamers to make their life easier and erase every trace with one command.
