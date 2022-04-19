@@ -3,4 +3,7 @@ This module contains every artifact that is registry key, why it is an artifact 
 
 ## Current Artifacts
 > ### BAM Key
-This key contains everything that a user ran and when did he run it. The key is under HKEY_LOCAL_MACHINE and contains this data for each SID.<br /> MrKaplan resolving every username to its SID and deleting the data that created within the defined time range.
+This key contains everything that a user ran and when did he run it. The key is under HKEY_LOCAL_MACHINE and contains this data for each SID.<br /> MrKaplan resolving every username to its SID and deleting the data that created within the defined time range.<br /><br />
+
+> ### UserAssist Key
+This key contains information about everything that the user ran and when did he run it. The program name is saved as ROT13 and each program contains execution time, location and etc. MrKaplan resolving every username to its SID and deleting the data that created within the defined time range.
