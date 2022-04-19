@@ -11,6 +11,16 @@ As you saw from the help command, there are few options that MrKaplan can run wi
 - -Users: This option cannot be run with -RunAsUser, the users option allows to delete artifacts for another users on the current PC (the current user comes by default and there is no need to add it).
 - -RunAsUser: This option cannot be run with -Users, the RunAsUsers option allows to delete artifact with only user privileges.
 - -EtwBypassMethod: This option cannot be run with -RunAsUser, the EtwBypassMethod option allows to choose which method will be selected to stop event logging (You can read more about it in the Event Logging bypass section).
+- -Exclusions: This option allows you to control what evidence won't be cleaned. Current supported evidences:
+- - eventlogs => Do not stop ETW
+- - pshistory => Do not overwrite PowerShell history
+- - userassist => Do not clear UserAssist registry key
+- - bamkey => Do not clear the BAM registry key.
+- - inetcache => Do not clear the INet cache folder.
+- - windowshistory => Do not clear the windows history folder.
+- - officehistory => Do not clear the office history folder.
+- - cryptnetcache => Do not clear the CryptNetUrlCache folder.
+- - prefetch => Do not clear prefetches.
 
 ## Running states
 - begin: When you want to start your operation use this command with the switches above and MrKaplan will create the fitting config file.
@@ -22,8 +32,8 @@ I see a lot of tools that aim to leave no traces behind and re-implement the sam
 
 ## What is planned for this project?
 Currently I'm working on several things:
-- Add do not clean feature
-- Add **A LOT** more artifacts
+- Add more artifacts
+- Create a version as module
 
 ## Why you chose PowerShell?
 It is an easy language that installed on every modern windows computer and has great integration with the OS.
