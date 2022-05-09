@@ -16,6 +16,8 @@ As you saw from the help command, there are few options that MrKaplan can run wi
 - - pshistory => Do not overwrite PowerShell history
 - - userassist => Do not clear UserAssist registry key
 - - bamkey => Do not clear the BAM registry key.
+- - comdlg32 => Do not clear the ComDlg32 registry key.
+- - appcompatcache => Do not clear the AppCompatCache registry key.
 - - inetcache => Do not clear the INet cache folder.
 - - windowshistory => Do not clear the windows history folder.
 - - officehistory => Do not clear the office history folder.
@@ -23,8 +25,8 @@ As you saw from the help command, there are few options that MrKaplan can run wi
 - - prefetch => Do not clear prefetches.
 
 ## Running states
-- begin: When you want to start your operation use this command with the switches above and MrKaplan will create the fitting config file.
-- end: When you want to clean up evidences and finished your operation, run this command with the config file in your current directory.
+- begin: When you want to start your operation use this command with the switches above and MrKaplan will create the fitting config under HKCU:\Software\MrKaplan.
+- end: When you want to clean up evidences and finished your operation.
 - timestomp: When you want to timestomp a file in the end of your operations use this command with -StompedFilePath to save the required information.
 
 ## Why you created this project?
